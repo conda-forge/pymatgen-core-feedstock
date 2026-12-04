@@ -14,7 +14,7 @@ source:
 
 build:
   number: 0
-  skip: match(python, "<=3.10")
+  skip: match(python, "<=3.11")
   script:
     env:
       SETUPTOOLS_SCM_PRETEND_VERSION: ${{ version }}
