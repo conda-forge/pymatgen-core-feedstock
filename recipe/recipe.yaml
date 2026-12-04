@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pymatgen-core
-  version: "2026.10.31"
+  version: "2026.12.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pymatgen_core-${{ version }}.tar.gz
-  sha256: b37da51a77dd00b2b8babd2649933b70a9d5e066871581468bde982586d50916
+  sha256: 0b037bd868c1b24b27cecf4a7ff63aafb23cd6679f2f634c56d579f862795d71
 
 build:
   number: 0
